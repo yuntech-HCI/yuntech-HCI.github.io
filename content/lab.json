@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-27",
+  "updated": "2026-12-09",
   "members": [
     {
       "id": "ShiuCW",
@@ -251,6 +251,10 @@
     {
       "group": "學術國際期刊",
       "text": "W. Hong, T.S. Chen, and C.W. Shiu, “Reversible Data Hiding for High Quality Images Using Modification of Prediction Errors,” Journal of Systems and Software, vol. 82, no. 11, pp. 1833-1842, Nov. 2009. (SCI, IF=2.559, Times cited=301)"
+    },
+    {
+      "group": "學術國際研討會論文",
+      "text": "Wen-Hsuan Wu, Yun-Zhen Chen, and Chih-Wei Shiu, “Effects of First- vs. Third-Person Perspectives on Emotional Responses and Role Identification in a Treadmill-Based Serious Game of the Baishatun Mazu Pilgrimage,” The 10th International Conference on Computer Graphics and Virtuality (ICCGV 2027), 2027."
     },
     {
       "group": "學術國際研討會論文",
